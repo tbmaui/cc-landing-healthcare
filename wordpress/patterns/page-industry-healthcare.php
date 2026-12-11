@@ -5,7 +5,7 @@
  * Categories: cc-page-starters
  * Block Types: core/post-content
  * Post Types: page
- * Description: Healthcare, med spa, dental and chiropractic landing page with an illustrated ledger hero, reimbursement-focused features, plan fit, client stories, FAQ and consultation form.
+ * Description: Healthcare, med spa, dental and chiropractic landing page with an photographic hero, reimbursement-focused features, plan fit, client stories, FAQ and consultation form.
  * Keywords: healthcare, medical practice, med spa, dental, industry, landing page, full page
  * Viewport Width: 1400
  *
@@ -21,6 +21,8 @@ $cc_industry = array(
 		'trust'   => __( 'Most practices are onboarded and running smoothly within 1 to 2 weeks.', 'cc-modern' ),
 		'image'   => 'industry-healthcare.svg',
 		'alt'     => '',
+		'photo'     => 'industry-healthcare-office.jpg',
+		'photo_alt' => __( 'A healthcare office manager reviewing patient billing and compliance records on a laptop in a warm clinic office', 'cc-modern' ),
 	),
 	'trust'    => array(
 		__( 'Trusted by clinics, medical practices and healthcare firms nationwide', 'cc-modern' ),
