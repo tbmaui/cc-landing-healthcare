@@ -183,7 +183,7 @@ $cc_industry = array(
 			),
 			array(
 				'q' => __( 'We already have internal accounting staff. Can you support or review their work?', 'cc-modern' ),
-				'a' => __( 'Yes. Many healthcare clients use our oversight services to catch errors, tighten financial controls and check billing accuracy.', 'cc-modern' ),
+				'a' => __( 'Yes. Many healthcare clients use our oversight services to catch errors, tighten financial controls and check that billing reports are recorded correctly.', 'cc-modern' ),
 			),
 			array(
 				'q' => __( 'How quickly can we get set up?', 'cc-modern' ),
